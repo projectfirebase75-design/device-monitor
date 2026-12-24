@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Device Monitor — Beranda</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'media' };
+  </script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 to-slate-200 dark:from-slate-900 dark:to-slate-800 text-slate-900 dark:text-slate-100">
+  <main class="max-w-4xl mx-auto px-4 py-12">
+    <header class="mb-10">
+      <h1 class="text-4xl font-bold mb-2">🖥️ Device Monitor</h1>
+      <p class="text-slate-600 dark:text-slate-300">
+        Monitoring status perangkat, berbagi layar jarak jauh, dan snapshot gambar — dengan persetujuan eksplisit.
+      </p>
+    </header>
+
+    <section class="grid md:grid-cols-2 gap-6 mb-10">
+      <div class="p-6 rounded-2xl bg-white dark:bg-slate-800 shadow">
+        <h2 class="text-xl font-semibold mb-2">🔴 URL Client — Live Screen</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-300 mb-3">
+          Berbagi layar real-time (WebRTC) setelah pengguna menyetujui tombol dan dialog izin resmi browser.
+        </p>
+        <ul class="text-sm list-disc pl-5 space-y-1 text-slate-600 dark:text-slate-300">
+          <li>Streaming peer-to-peer</li>
+          <li>Butuh persetujuan eksplisit</li>
+          <li>Auto-berhenti saat track berakhir</li>
+        </ul>
+      </div>
+      <div class="p-6 rounded-2xl bg-white dark:bg-slate-800 shadow">
+        <h2 class="text-xl font-semibold mb-2">📸 IMG Client — Snapshot</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-300 mb-3">
+          Kirim snapshot gambar berkala (JPEG terkompresi) atau unggah/kamera untuk perangkat mobile.
+        </p>
+        <ul class="text-sm list-disc pl-5 space-y-1 text-slate-600 dark:text-slate-300">
+          <li>Snapshot layar tiap 4 detik (desktop)</li>
+          <li>Unggah / kamera (HP & desktop)</li>
+          <li>Hanya 20 gambar terakhir disimpan</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="p-6 rounded-2xl bg-white dark:bg-slate-800 shadow mb-10">
+      <h2 class="text-xl font-semibold mb-3">🔐 Alur Persetujuan</h2>
+      <ol class="list-decimal pl-5 space-y-2 text-sm text-slate-600 dark:text-slate-300">
+        <li>Admin membuat perangkat & membagikan tautan client.</li>
+        <li>Saat tautan dibuka, perangkat otomatis <strong>terkunci permanen</strong> (tidak dapat dihapus).</li>
+        <li>Pengguna melihat kartu persetujuan dan harus menekan tombol setuju sebelum dialog izin resmi browser muncul.</li>
+        <li>Hanya setelah izin diberikan, layar/gambar dikirim.</li>
+      </ol>
+    </section>
+
+    <div class="text-center">
+      <a href="/admin.html" class="inline-block px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold shadow">
+        Masuk ke Panel Admin →
+      </a>
+    </div>
+  </main>
+</body>
+</html>
